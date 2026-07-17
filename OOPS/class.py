@@ -11,3 +11,5 @@ print(e1.get_salary())
 e2 = Employee()
 print(e2.get_salary())
 print(e2.company)
+
+# This is a comment 
